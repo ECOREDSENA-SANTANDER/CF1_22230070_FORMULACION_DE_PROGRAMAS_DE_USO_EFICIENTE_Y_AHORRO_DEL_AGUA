@@ -170,7 +170,7 @@
     p Una metodología práctica consiste en asignar valores cualitativos.
 
     .row.justify-content-center.align-items-center.mb-3(data-aos="zoom-in-left")
-        .col-lg-6.mb-3 
+        .col-lg-8.mb-3 
           .titulo-sexto.color-acento-contenido(data-aos='fade-right')
             h5 Tabla 5.
             span Escala de valoración cualitativa
@@ -197,7 +197,7 @@
                 tr
                   td #[b Muy alta]
                   td Existe alta probabilidad de afectación.
-        .col-lg-6.col-10.col-md-8
+        .col-lg-4.col-10.col-md-8
           img(src='@/assets/curso/temas/t2/img06.png', alt='')
 
     .row.justify-content-start.mb-4(data-aos="zoom-in-left")

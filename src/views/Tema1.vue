@@ -138,7 +138,7 @@
       p Actualmente es recomendable utilizar sistemas de referencia oficiales como MAGNA-SIRGAS.
 
       .row.justify-content-center.align-items-center.mb-3(data-aos="fade-left")
-        .col-lg-4.mb-3
+        .col-lg-6.mb-3
           .titulo-sexto.color-acento-contenido(data-aos='fade-right')
             h5 Tabla 1. 
             span Variables para localización espacial
@@ -165,7 +165,7 @@
                 tr.bg4
                   td Tipo de captación.
                   td Superficial.
-        .col-lg-8.col-md-10
+        .col-lg-6.col-md-10
           img(src='@/assets/curso/temas/t1/img03.png' alt='')
 
       .row.justify-content-start.mb-4(data-aos="zoom-in-left")
@@ -352,7 +352,7 @@
                     img(src='@/assets/curso/temas/t1/12.png' alt='')
                 p.mb-0 #[b Condiciones de seguimiento y control:] requisitos establecidos por la autoridad ambiental para verificar el cumplimiento de las condiciones de la concesión. 
 
-      p Durante la formulación del #[b Programa de Uso Eficiente y Ahorro del Agua (PUEAA)], es necesario verificar que la información de la concesión corresponda con las condiciones actuales del sistema de abastecimiento. Para ello, se deben registrar como mínimo:
+      p Durante la formulación del #[b Programa de Uso Eficiente y Ahorro del Agua (PUEAA)], es necesario verificar que la información de la concesión corresponda con las condiciones actuales del sistema de abastecimiento. Para ello, se debe registrar como mínimo:
 
       .row.justify-content-center.align-items-center.mb-3(data-aos="fade-left")
         .col-lg-5.mb-3 
@@ -482,7 +482,8 @@
           .row.justify-content-center
             .col-lg-6.mb-4.mb-md-0
               h5 Zonificación hidrográfica nacional
-              p En Colombia, la planificación del recurso hídrico se realiza mediante una organización territorial que incluye áreas hidrográficas, zonas hidrográficas, subzonas hidrográficas y unidades hidrológicas. Esta clasificación facilita la gestión integral del agua, el ordenamiento de cuencas y la formulación de instrumentos como los Planes de Ordenación y Manejo de Cuencas Hidrográficas (POMCA). Para fuentes subterráneas, la caracterización incluye la identificación de la provincia hidrogeológica o del sistema acuífero correspondiente, lo que permite evaluar la disponibilidad del recurso, las condiciones de recarga y los posibles riesgos de sobreexplotación.
+              p En Colombia, la planificación del recurso hídrico se realiza mediante una organización territorial que incluye áreas hidrográficas, zonas hidrográficas, subzonas hidrográficas y unidades hidrológicas. Esta clasificación facilita la gestión integral del agua, el ordenamiento de cuencas y la formulación de instrumentos como los Planes de Ordenación y Manejo de Cuencas Hidrográficas (POMCA).
+              p Para fuentes subterráneas, la caracterización incluye la identificación de la provincia hidrogeológica o del sistema acuífero correspondiente, lo que permite evaluar la disponibilidad del recurso, las condiciones de recarga y los posibles riesgos de sobreexplotación.
             .col-lg-6.col-md-10
               figure
                 img(src='@/assets/curso/temas/t1/img12.png', alt='')
@@ -1095,9 +1096,13 @@
           
           .col-lg-12(data-aos="fade-left")
             .tarjeta.bg1.p-4.h-100
-              h5 Componentes característicos
+              h5 
               .row
                 .col-lg-6
+                  ul.lista-ul--color
+                    li.d-flex
+                      i.fas.fa-angle-right2
+                      | Componentes característicos.
                   ul.lista-ul--color
                     li.d-flex
                       i.fas.fa-angle-right2
@@ -1205,7 +1210,7 @@
 
         .row(titulo="Sistemas comerciales y de servicios")
           .col-lg-12.mb-4.mb-md-0
-            p Comprenden hoteles, restaurantes, centros comerciales, hospitales privados, estaciones de servicio y establecimientos turísticos. En estos sistemas el consumo depende principalmente del número de usuarios y del tipo de servicio prestado. Las actividades con mayor demanda incluyen: lavanderías, cocinas industriales, sanitarios, sistemas de climatización, piscinas y limpieza. La implementación de tecnologías eficientes y de programas de sensibilización puede reducir significativamente el consumo sin afectar la calidad del servicio.
+            p Comprenden hoteles, restaurantes, centros comerciales, hospitales privados, estaciones de servicio y establecimientos turísticos. En estos sistemas, el consumo depende principalmente del número de usuarios y del tipo de servicio prestado. Las actividades con mayor demanda incluyen: lavanderías, cocinas industriales, sanitarios, sistemas de climatización, piscinas y limpieza. La implementación de tecnologías eficientes y de programas de sensibilización puede reducir significativamente el consumo sin afectar la calidad del servicio.
 
         .row(titulo="Sistema ambiental")
           .col-lg-12.mb-4.mb-md-0
@@ -1416,7 +1421,7 @@
       p Uno de los principales objetivos del diagnóstico es determinar cuánto consume cada proceso.
 
       .row.justify-content-center.align-items-center.mb-3(data-aos="zoom-in-left")
-        .col-lg-6.mb-3 
+        .col-lg-8.mb-3 
           .titulo-sexto.color-acento-contenido(data-aos='fade-right')
             h5 Tabla 3.
             span Ejemplo de caracterización de consumos
@@ -1461,7 +1466,7 @@
                   td #[b Total]
                   td 3.000
                   td 100
-        .col-lg-6.col-10.col-md-8
+        .col-lg-4.col-10.col-md-8
           img(src='@/assets/curso/temas/t1/img37.png', alt='')
 
       p La tabla evidencia que el proceso de producción representa el mayor consumo y, por tanto, constituye la principal oportunidad para implementar medidas de ahorro.
