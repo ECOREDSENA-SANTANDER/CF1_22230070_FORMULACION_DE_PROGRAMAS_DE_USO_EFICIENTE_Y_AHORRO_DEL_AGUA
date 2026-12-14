@@ -229,7 +229,7 @@ export default {
       autores: [
         {
           nombre: 'Margarita Inés Viloria Villegas',
-          cargo: 'Profesional 04',
+          cargo: 'Profesional 04/Experta técnica',
           centro: 'Centro Biotecnológico del Caribe - Regional Cesar',
         },
         {
